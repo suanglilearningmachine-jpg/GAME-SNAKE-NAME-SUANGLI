@@ -1,0 +1,28 @@
+Game akan dimulai di console. Ikuti instruksi:
+Masukkan nama pemain.
+
+Pilih tingkat kesulitan (1: Easy, 2: Medium, 3: Hard).
+Gunakan tombol w (atas), a (kiri), s (bawah), d (kanan) untuk menggerakkan snake.
+Tekan x untuk keluar.
+Game akan berjalan dalam loop sampai snake menabrak dinding atau ekornya.
+
+Tips Tambahan:
+
+Jika game terasa terlalu cepat/lambat, ubah nilai dfc di fungsi SetDifficulty() (nilai lebih kecil = lebih cepat).
+Jika ada error kompilasi (misalnya "undefined reference"), pastikan semua header tersedia. Kode ini sudah lengkap, tapi pastikan compiler mendukung C++11 atau lebih.
+
+
+
+Untuk debugging, tambahkan cout statements jika diperlukan.
+Jika Menggunakan Visual Studio:
+Buka Visual Studio, buat project baru "Console App" (C++).
+Ganti kode di main.cpp dengan kode Anda.
+Build (F7) dan Run (F5).
+Jika di Linux (Modifikasi Diperlukan):
+Ganti <conio.h> dan <windows.h> dengan <ncurses.h> (install dengan sudo apt-get install libncurses5-dev di Ubuntu).
+Ganti Sleep(dfc) dengan usleep(dfc * 1000).
+Ganti system("cls") dengan clear().
+Ganti _kbhit() dan _getch() dengan fungsi ncurses seperti getch() non-blocking.
+Kompilasi: g++ snake.cpp -o snake -lncurses.
+Jalankan: ./snake.
+Jika Anda mengalami error spesifik atau perlu modifikasi kode (misalnya menambahkan fitur), berikan detailnya! Jika ini untuk tugas sekolah, pastikan kode sesuai dengan instruksi dosen.
